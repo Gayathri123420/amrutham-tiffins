@@ -1,0 +1,9 @@
+Testing checklist
+[ ] app.py starts with: streamlit run app.py
+[ ] Telugu title displays
+[ ] Each menu card shows its local image
+[ ] Category filter works
+[ ] Order form calculates item price x quantity
+[ ] Empty customer details show validation message
+
+Note: Images are generated visual preview crops for the project demo. Replace with your own licensed food photographs before commercial publication.
